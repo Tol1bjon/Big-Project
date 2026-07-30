@@ -5,7 +5,7 @@
             "status": false,
             "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShlVZY6zfK1zE895NP_iVs4RNtDKGIdackI1VxSYKwAQ&s=10",
             "name": "High-Back Bench",
-            "price": "$9,99",
+            "price": 9.99,
             "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas."
         },
         {
@@ -13,7 +13,7 @@
             "status": false,
             "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvW90HiCUk-RweHjbyeOHPru9ih0cE66OOrW5w8W4VKg&s=10",
             "name": "Utopia Sofa",
-            "price": "$39,95",
+            "price": 39.95,
             "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas."
         },
         {
@@ -21,7 +21,7 @@
             "status": false,
             "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA20-F5-HHzrcztxb-zhcokaz0kC9N--V8cbFy06WBnw&s=10",
             "name": "Entertainment Center",
-            "price": "$29,98",
+            "price": 29.98,
             "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas."
         },
         {
@@ -29,7 +29,7 @@
             "status": false,
             "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiYzC2pal1yE_FT-Zk1678JaqeYhKETCgLh7AxiV1h_g&s=10",
             "name": "Albany Table",
-            "price": "$79,99",
+            "price": 79.99,
             "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas."
         },
         {
@@ -37,7 +37,7 @@
             "status": false,
             "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnb60q39PAbEILQFHmwpJ3In2QtCbvm8SqE97ccDo5Hw&s",
             "name": "Accent Chair",
-            "price": "$25,99",
+            "price": 25.99,
             "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas."
         },
         {
@@ -45,7 +45,7 @@
             "status": false,
             "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTckRcJvhzIJ8j_jO-QZGPqW7Ikomwu9N0OZ72NFjA1RA&s=10",
             "name": "Wooden Table",
-            "price": "$45,99",
+            "price": 45.99,
             "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas."
         },
         {
@@ -53,7 +53,7 @@
             "status": false,
             "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl4FO0RkmyKAUCKseiWB2yz9Nh8vTImAskKfIRpEIhUw&s=10",
             "name": "Dining Table",
-            "price": "$6,99",
+            "price": 6.99,
             "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas."
         },
         {
@@ -61,7 +61,7 @@
             "status": false,
             "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjg94hMrK2BanYztzm7EOTrI-8t-ncc_1Xju6xmAKUOg&s",
             "name": "Sofa Set",
-            "price": "$69,99",
+            "price": 69.99,
             "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas."
         },
         {
@@ -69,7 +69,7 @@
             "status": false,
             "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZS-yXXJUVC_20L-SQrYJx4zXk65FHtw-sXpIfWx5bnA&s",
             "name": "Modern Bookshelf",
-            "price": "$8,99",
+            "price": 8.99,
             "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas."
         }
     ]

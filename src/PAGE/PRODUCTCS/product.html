@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comfy - Products</title>
+  <link rel="stylesheet" href="product.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header header-light">
+    <nav class="nav">
+      <ul class="nav-list">
+        <li class="nav-item home"><a href="#" class="nav-link nav-link-dark">Home</a></li>
+        <li class="nav-item"><a href="#" class="nav-link nav-link-dark">Products</a></li>
+        <li class="nav-item about"><a href="#" class="nav-link nav-link-dark">About</a></li>
+      </ul>
+
+      <div class="logo logo-dark">comfy</div>
+
+      <div class="cart-box">
+        <button class="cart-btn cart-btn-dark" type="button">
+          <svg class="cart-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 3H4L4.8 7M4.8 7H21L18 15H7M4.8 7L6.5 15H18M18 15L17.2 19H8M9 22C9.55 22 10 21.55 10 21C10 20.45 9.55 20 9 20C8.45 20 8 20.45 8 21C8 21.55 8.45 22 9 22ZM17 22C17.55 22 18 21.55 18 21C18 20.45 17.55 20 17 20C16.45 20 16 20.45 16 21C16 21.55 16.45 22 17 22Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <span class="cart-count">0</span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== BREADCRUMB ===== -->
+  <section class="breadcrumb">
+    <h1 class="breadcrumb-title">Home / Products</h1>
+  </section>
+
+  <!-- ===== PRODUCTS PAGE ===== -->
+  <section class="products">
+    <div class="products-wrap">
+
+      <!-- ===== SIDEBAR ===== -->
+      <aside class="sidebar">
+        <input type="text" class="search-input" placeholder="Search...">
+
+        <div class="filter-block">
+          <h3 class="filter-title">Company</h3>
+          <ul class="company-list">
+            <li class="company-item"><a href="#" class="company-link">All</a></li>
+            <li class="company-item"><a href="#" class="company-link">Ikea</a></li>
+            <li class="company-item"><a href="#" class="company-link">Marcos</a></li>
+            <li class="company-item"><a href="#" class="company-link">Caressa</a></li>
+            <li class="company-item"><a href="#" class="company-link">Liddy</a></li>
+          </ul>
+        </div>
+
+        <div class="filter-block">
+          <h3 class="filter-title">Price</h3>
+          <input type="range" class="price-range" min="0" max="80" value="80">
+          <p class="price-value">Value: $80</p>
+        </div>
+      </aside>
+
+      <!-- ===== PRODUCT GRID ===== -->
+      <div class="card-list">
+
+        <!-- одна карточка-шаблон, дальше копируешь ее для остальных товаров -->
+
+      </div>
+
+    </div>
+  </section>
+
+</body>
+<script type="module" src="./JS/product.js"></script>
+<script type="module" src="./JS/product_FORM.js"></script>
+</html>
