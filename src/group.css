@@ -1,0 +1,255 @@
+/* ===== bag modal ===== */
+.bag-modal {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: auto;
+  margin: 0;
+  width: 420px;
+  max-width: 90vw;
+  height: 100vh;
+  max-height: 100vh;
+  padding: 40px;
+  border: none;
+  background-color: #f4f5f7;
+  /* display: flex; ← убрали отсюда */
+}
+
+.bag-modal[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.bag-modal::backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.bag-head {
+  position: relative;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.bag-close-btn {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 30px;
+  height: 30px;
+  color: #222222;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.bag-close-btn svg {
+  width: 100%;
+  height: 100%;
+}
+
+.bag-close-btn:hover {
+  color: #d97757;
+  transform: scale(1.1);
+}
+
+.bag-close-btn:active {
+  transform: scale(0.9);
+}
+
+.bag-close-btn:focus-visible {
+  outline: 2px solid #d97757;
+  outline-offset: 4px;
+}
+
+.bag-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-size: 28px;
+  color: #222222;
+}
+
+.bag-list {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.bag-item {
+  display: flex;
+  gap: 16px;
+}
+
+/* место под картину товара - замени на <img> */
+.bag-item-img-place {
+  width: 110px;
+  height: 90px;
+  flex-shrink: 0;
+  background-color: #e6e6e6;
+  overflow: hidden;
+}
+
+.bag-item-img {
+  width: 100%;
+  height: 100%;
+}
+
+.bag-item-info {
+  flex: 1;
+}
+
+.bag-item-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.bag-item-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: #222222;
+}
+
+.bag-item-remove-btn {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: #8a8a8a;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.bag-item-remove-btn svg {
+  width: 100%;
+  height: 100%;
+}
+
+.bag-item-remove-btn:hover {
+  color: #d97757;
+}
+
+.bag-item-remove-btn:active {
+  transform: scale(0.85);
+}
+
+.bag-item-remove-btn:focus-visible {
+  outline: 2px solid #d97757;
+  outline-offset: 2px;
+}
+
+.bag-item-price {
+  font-size: 15px;
+  font-weight: 600;
+  color: #222222;
+  margin-bottom: 12px;
+}
+
+.bag-item-count-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.bag-count-plus-btn,
+.bag-count-minus-btn {
+  width: 22px;
+  height: 22px;
+  color: #c1652f;
+  border: 1px solid #c1652f;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.bag-count-plus-btn svg,
+.bag-count-minus-btn svg {
+  width: 60%;
+  height: 60%;
+}
+
+.bag-count-plus-btn:hover,
+.bag-count-minus-btn:hover {
+  background-color: #c1652f;
+  color: #ffffff;
+}
+
+.bag-count-plus-btn:active,
+.bag-count-minus-btn:active {
+  transform: scale(0.9);
+}
+
+.bag-count-plus-btn:focus-visible,
+.bag-count-minus-btn:focus-visible {
+  outline: 2px solid #c1652f;
+  outline-offset: 2px;
+}
+
+.bag-item-count {
+  font-size: 15px;
+  font-weight: 600;
+  color: #222222;
+  min-width: 16px;
+  text-align: center;
+}
+
+.bag-footer {
+  padding-top: 25px;
+}
+
+.bag-total-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.bag-total-label {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-size: 20px;
+  color: #222222;
+}
+
+.bag-total-value {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-size: 20px;
+  color: #222222;
+}
+
+.checkout-btn {
+  width: 100%;
+  padding: 16px 0;
+  background-color: #c1652f;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.checkout-btn:hover {
+  background-color: #a8531f;
+}
+
+.checkout-btn:active {
+  transform: translateY(2px) scale(0.98);
+}
+
+.checkout-btn:focus-visible {
+  outline: 2px solid #222222;
+  outline-offset: 4px;
+}
+
+
+/* ===== adaptive ===== */
+@media (max-width: 900px) {
+  .bag-modal {
+    width: 100vw;
+    max-width: 100vw;
+    padding: 25px;
+  }
+}

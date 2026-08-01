@@ -1,76 +1,86 @@
 {
-    "users": [
-        {
-            "id": "1",
-            "status": false,
-            "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShlVZY6zfK1zE895NP_iVs4RNtDKGIdackI1VxSYKwAQ&s=10",
-            "name": "High-Back Bench",
-            "price": 9.99,
-            "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas."
-        },
-        {
-            "id": "2",
-            "status": false,
-            "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvW90HiCUk-RweHjbyeOHPru9ih0cE66OOrW5w8W4VKg&s=10",
-            "name": "Utopia Sofa",
-            "price": 39.95,
-            "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas."
-        },
-        {
-            "id": "3",
-            "status": false,
-            "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA20-F5-HHzrcztxb-zhcokaz0kC9N--V8cbFy06WBnw&s=10",
-            "name": "Entertainment Center",
-            "price": 29.98,
-            "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas."
-        },
-        {
-            "id": "4",
-            "status": false,
-            "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiYzC2pal1yE_FT-Zk1678JaqeYhKETCgLh7AxiV1h_g&s=10",
-            "name": "Albany Table",
-            "price": 79.99,
-            "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas."
-        },
-        {
-            "id": "5",
-            "status": false,
-            "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnb60q39PAbEILQFHmwpJ3In2QtCbvm8SqE97ccDo5Hw&s",
-            "name": "Accent Chair",
-            "price": 25.99,
-            "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas."
-        },
-        {
-            "id": "6",
-            "status": false,
-            "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTckRcJvhzIJ8j_jO-QZGPqW7Ikomwu9N0OZ72NFjA1RA&s=10",
-            "name": "Wooden Table",
-            "price": 45.99,
-            "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas."
-        },
-        {
-            "id": "7",
-            "status": false,
-            "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl4FO0RkmyKAUCKseiWB2yz9Nh8vTImAskKfIRpEIhUw&s=10",
-            "name": "Dining Table",
-            "price": 6.99,
-            "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas."
-        },
-        {
-            "id": "8",
-            "status": false,
-            "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjg94hMrK2BanYztzm7EOTrI-8t-ncc_1Xju6xmAKUOg&s",
-            "name": "Sofa Set",
-            "price": 69.99,
-            "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas."
-        },
-        {
-            "id": "9",
-            "status": false,
-            "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZS-yXXJUVC_20L-SQrYJx4zXk65FHtw-sXpIfWx5bnA&s",
-            "name": "Modern Bookshelf",
-            "price": 8.99,
-            "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas."
-        }
-    ]
+  "users": [
+    {
+      "id": "2",
+      "status": false,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvW90HiCUk-RweHjbyeOHPru9ih0cE66OOrW5w8W4VKg&s=10",
+      "name": "Utopia Sofa",
+      "price": 39.95,
+      "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas.",
+      "company": "Marcos",
+      "count": 1
+    },
+    {
+      "id": "3",
+      "status": false,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA20-F5-HHzrcztxb-zhcokaz0kC9N--V8cbFy06WBnw&s=10",
+      "name": "Entertainment Center",
+      "price": 29.98,
+      "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas.",
+      "company": "Caressa",
+      "count": 1
+    },
+    {
+      "id": "4",
+      "status": false,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiYzC2pal1yE_FT-Zk1678JaqeYhKETCgLh7AxiV1h_g&s=10",
+      "name": "Albany Table",
+      "price": 79.99,
+      "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas.",
+      "company": "Liddy",
+      "count": 1
+    },
+    {
+      "id": "5",
+      "status": false,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnb60q39PAbEILQFHmwpJ3In2QtCbvm8SqE97ccDo5Hw&s",
+      "name": "Accent Chair",
+      "price": 25.99,
+      "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas.",
+      "company": "Ikea",
+      "count": 1
+    },
+    {
+      "id": "6",
+      "status": false,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTckRcJvhzIJ8j_jO-QZGPqW7Ikomwu9N0OZ72NFjA1RA&s=10",
+      "name": "Wooden Table",
+      "price": 45.99,
+      "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas.",
+      "company": "Marcos",
+      "count": 1
+    },
+    {
+      "id": "7",
+      "status": false,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl4FO0RkmyKAUCKseiWB2yz9Nh8vTImAskKfIRpEIhUw&s=10",
+      "name": "Dining Table",
+      "price": 6.99,
+      "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas.",
+      "company": "Caressa",
+      "count": 1
+    },
+    {
+      "id": "WtHfOD0bh48",
+      "status": false,
+      "name": "tolib",
+      "company": "Ikea",
+      "price": 50.99,
+      "text": "hnjmlk;,njhbhnkjml,;.l,kmjnhbjnmk,l.;/",
+      "img": "data:image/png;base64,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"
+    }
+  ],
+  "basket": [
+    {
+      "id": "b1toB4gF5Ug",
+      "status": false,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA20-F5-HHzrcztxb-zhcokaz0kC9N--V8cbFy06WBnw&s=10",
+      "name": "Entertainment Center",
+      "price": 29.98,
+      "text": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae est voluptate itaque unde distinctio fuga corrupti consequatur necessitatibus asperiores eum aperiam nihil adipisci sint, dolor, impedit vitae ipsa expedita totam perspiciatis soluta! Facilis necessitatibus recusandae voluptatem maxime, corporis consequuntur vitae delectus deserunt asperiores blanditiis nulla aliquid esse dolorum quia inventore vel quisquam ab, fuga quas.",
+      "company": "Caressa",
+      "count": 4
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
