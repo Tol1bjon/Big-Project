@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Comfy - Rest, Relax, Unwind</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../../group.css">
 </head>
 <body>
 
@@ -30,9 +31,7 @@
     </nav>
   </header>
 
-  <!-- ===== HERO ===== -->
   <section class="hero">
-    <!-- сюда поставишь свою картину, например: <img src="images/hero-bg.jpg" class="hero-img" alt=""> -->
     <div class="hero-img-place"><img src="./IMG/Rectangle 37 (2).png" alt=""></div>
 
     <div class="hero-overlay"></div>
@@ -44,20 +43,48 @@
     </div>
   </section>
 
-  <!-- ===== FEATURED ===== -->
   <section class="featured">
     <h2 class="featured-title"><span class="title-slash">/</span> Featured</h2>
 
     <div class="card-list">
-
-      <!-- одна карточка-шаблон, дальше копируешь ее для остальных товаров -->
-
     </div>
 
     <button class="all-products-btn" type="button">All products</button>
   </section>
 
+
+
+
+
+
+  <dialog class="bag-modal">
+  <div class="bag-head">
+    <button class="bag-close-btn" type="button" aria-label="Close bag">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <h2 class="bag-title">Your Bag</h2>
+  </div>
+
+  <div class="bag-list">
+
+    <div class="bag-item">
+    </div>
+
+  </div>
+
+  <div class="bag-footer">
+    <div class="bag-total-row">
+      <span class="bag-total-label">Total:</span>
+      <span class="bag-total-value">$0,00</span>
+    </div>
+    <button class="checkout-btn" type="button">Checkout</button>
+  </div>
+</dialog>
+
 </body>
 <script type="module" src="./JS/main.js"></script>
 <script type="module" src="./JS//FORM.js"></script>
+<script src="../../group.js" type="module"></script>
 </html>

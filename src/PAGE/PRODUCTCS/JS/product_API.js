@@ -6,6 +6,8 @@ let search = document.querySelector('.search-input')
 let price = document.querySelector('.price-range')
 let dollar = document.querySelector('.price-value')
 let time = null
+let link = document.querySelectorAll('.company-link')
+let company = ''
 
 
 export default async function home() {
@@ -16,12 +18,16 @@ export default async function home() {
 
 async function search$() {
     try {
-        let { data } = await axios.get(API, {
-            params: {
-                "name:contains": search.value.trim(),
-                price_lte: price.value
-            }
-        })
+        let params = {
+            "name:contains": search.value.trim(),
+            price_lte: price.value
+        }
+
+        if (company !== '') {
+            params.company = company
+        }
+
+        let { data } = await axios.get(API, { params })
         homeUser(data)
     } catch (error) {
         console.log(error)
@@ -37,3 +43,10 @@ price.oninput = () => {
     dollar.innerHTML = `Value: $${price.value}`
     search$()
 }
+
+link.forEach(elem => {
+    elem.onclick = () => {
+        company = elem.textContent == "All" ? '' : elem.textContent
+        search$()
+    }
+})

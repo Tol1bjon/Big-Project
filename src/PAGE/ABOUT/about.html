@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="about.css">
+  <link rel="stylesheet" href="../../group.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header header-light">
+    <nav class="nav">
+      <ul class="nav-list">
+        <li class="nav-item"><a href="#" class="nav-link nav-link-dark home">Home</a></li>
+        <li class="nav-item"><a href="#" class="nav-link nav-link-dark product">Products</a></li>
+        <li class="nav-item"><a href="#" class="nav-link nav-link-dark">About</a></li>
+      </ul>
+
+      <div class="logo logo-dark">comfy</div>
+
+      <div class="cart-box">
+        <button class="cart-btn cart-btn-dark" type="button">
+          <svg class="cart-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 3H4L4.8 7M4.8 7H21L18 15H7M4.8 7L6.5 15H18M18 15L17.2 19H8M9 22C9.55 22 10 21.55 10 21C10 20.45 9.55 20 9 20C8.45 20 8 20.45 8 21C8 21.55 8.45 22 9 22ZM17 22C17.55 22 18 21.55 18 21C18 20.45 17.55 20 17 20C16.45 20 16 20.45 16 21C16 21.55 16.45 22 17 22Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <span class="cart-count">0</span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== BREADCRUMB ===== -->
+  <section class="breadcrumb">
+    <h1 class="breadcrumb-title">Home / About</h1>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about">
+    <h2 class="about-title"><span class="title-slash">/</span> Our history</h2>
+
+    <p class="about-text">
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fugiat accusantium sapiente tempora sed dolore esse deserunt eaque excepturi, delectus error accusamus vel eligendi, omnis beatae. Quisquam, dicta. Eos quod quisquam esse recusandae vitae neque dolore, obcaecati incidunt sesequi blanditiis est exercitationem molestiae delectus saepe odio eligendi modi porro eaque in libero minus unde sapiente consectetur architecto. Ullam rerum, nemo iste ex, eaque perspiciatis nisi, eum totam velit saepe sed quos similique amet. Ex, voluptate accusamus nesciunt totam vitae esse iste.
+    </p>
+  </section>
+
+
+
+
+
+
+
+  <dialog class="bag-modal">
+  <div class="bag-head">
+    <button class="bag-close-btn" type="button" aria-label="Close bag">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <h2 class="bag-title">Your Bag</h2>
+  </div>
+
+  <div class="bag-list">
+
+    <div class="bag-item">
+    </div>
+
+  </div>
+
+  <div class="bag-footer">
+    <div class="bag-total-row">
+      <span class="bag-total-label">Total:</span>
+      <span class="bag-total-value">$0,00</span>
+    </div>
+    <button class="checkout-btn" type="button">Checkout</button>
+  </div>
+</dialog>
+
+
+</body>
+<script src="./JS/about.js" type="module"></script>
+<script src="../../group.js" type="module"></script>
+</html>

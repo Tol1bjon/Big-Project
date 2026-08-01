@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comfy - Admin Panel</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <!-- ===== ADMIN HEADER ===== -->
+  <header class="admin-header">
+    <div class="logo logo-dark">comfy <span class="admin-tag">admin</span></div>
+
+    <div class="admin-header-actions">
+      <a href="#" class="site-link-btn" target="_blank">Go to site</a>
+      <button class="logout-btn" type="button">Log out</button>
+    </div>
+  </header>
+
+  <!-- ===== ADMIN CONTENT ===== -->
+  <section class="admin-content">
+    <div class="admin-top-row">
+      <h1 class="admin-title">Products</h1>
+      <button class="add-product-btn" type="button">+ Add product</button>
+    </div>
+
+    <table class="admin-table">
+      <thead>
+        <tr class="admin-table-head-row">
+          <th class="admin-th">Image</th>
+          <th class="admin-th">Name</th>
+          <th class="admin-th">Company</th>
+          <th class="admin-th">Price</th>
+          <th class="admin-th">Actions</th>
+        </tr>
+      </thead>
+
+      <tbody class="admin-table-body">
+
+        <!-- одна строка-шаблон, дальше копируешь ее для остальных товаров -->
+        <tr class="admin-row">
+        </tr>
+
+      </tbody>
+    </table>
+  </section>
+
+
+
+
+
+
+
+
+<dialog class="add-modal">
+  <div class="add-modal-head">
+    <h2 class="add-modal-title">Add product</h2>
+    <button class="add-modal-close-btn" type="button" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+
+  <form class="add-form">
+
+    <div class="add-img-box">
+      <img class="add-img-preview" src="" alt="">
+    </div>
+
+    <div class="add-field">
+      <label class="add-label" for="add-file">Image</label>
+      <input type="file" id="add-file" class="add-file-input" accept="image/*" name="img">
+    </div>
+
+    <div class="add-field">
+      <label class="add-label" for="add-name">Name</label>
+      <input type="text" id="add-name" class="add-input" placeholder="Product name" name="name">
+    </div>
+
+    <div class="add-field">
+      <label class="add-label" for="add-company">Company</label>
+      <select id="add-company" class="add-select" name="select">
+        <option value="Ikea">Ikea</option>
+        <option value="Marcos">Marcos</option>
+        <option value="Caressa">Caressa</option>
+        <option value="Liddy">Liddy</option>
+      </select>
+    </div>
+
+    <div class="add-field">
+      <label class="add-label" for="add-price">Price</label>
+      <input type="number" id="add-price" class="add-input" placeholder="0.00" step="0.01" name="price">
+    </div>
+
+    <div class="add-field">
+      <label class="add-label" for="add-text">Description</label>
+      <textarea id="add-text" class="add-textarea" placeholder="Product description" name="text"></textarea>
+    </div>
+
+    <button type="submit" class="add-save-btn">Save</button>
+  </form>
+</dialog>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<dialog class="edit-modal">
+  <div class="edit-modal-head">
+    <h2 class="edit-modal-title">Edit product</h2>
+    <button class="edit-modal-close-btn" type="button" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+
+  <form class="edit-form">
+
+    <div class="edit-img-box">
+      <img class="edit-img-preview" src="" alt="">
+    </div>
+
+    <div class="edit-field">
+      <label class="edit-label" for="edit-file">Image</label>
+      <input type="file" id="edit-file" name="img" class="edit-file-input" accept="image/*">
+    </div>
+
+    <div class="edit-field">
+      <label class="edit-label" for="edit-name">Name</label>
+      <input type="text" id="edit-name" name="name" class="edit-input" placeholder="Product name">
+    </div>
+
+    <div class="edit-field">
+      <label class="edit-label" for="edit-company">Company</label>
+      <select id="edit-company" name="select" class="edit-select">
+        <option value="All">All</option>
+        <option value="Ikea">Ikea</option>
+        <option value="Marcos">Marcos</option>
+        <option value="Caressa">Caressa</option>
+        <option value="Liddy">Liddy</option>
+      </select>
+    </div>
+
+    <div class="edit-field">
+      <label class="edit-label" for="edit-price">Price</label>
+      <input type="number" id="edit-price" name="price" class="edit-input" placeholder="0.00" step="0.01">
+    </div>
+
+    <div class="edit-field">
+      <label class="edit-label" for="edit-text">Description</label>
+      <textarea id="edit-text" name="text" class="edit-textarea" placeholder="Product description"></textarea>
+    </div>
+
+    <button type="submit" class="edit-save-btn">Save changes</button>
+  </form>
+</dialog>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<dialog class="info-modal">
+  <div class="info-modal-head">
+    <h2 class="info-modal-title">Product info</h2>
+    <button class="info-modal-close-btn" type="button" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+
+  <div class="info-img-box">
+    <img class="info-img" src="" alt="">
+  </div>
+
+  <div class="info-row">
+    <span class="info-label">Name</span>
+    <span class="info-value info-name">Product name</span>
+  </div>
+
+  <div class="info-row">
+    <span class="info-label">Company</span>
+    <span class="info-value info-company">Company</span>
+  </div>
+
+  <div class="info-row">
+    <span class="info-label">Price</span>
+    <span class="info-value info-price">$0,00</span>
+  </div>
+
+  <div class="info-row">
+    <span class="info-label">Status</span>
+    <span class="info-value info-status">Active</span>
+  </div>
+
+  <div class="info-text-block">
+    <span class="info-label">Description</span>
+    <p class="info-text">Product description</p>
+  </div>
+</dialog>
+
+</body>
+<script type="module" src="./JS/admin.js"></script>
+</html>

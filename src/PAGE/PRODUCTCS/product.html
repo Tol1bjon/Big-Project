@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Comfy - Products</title>
   <link rel="stylesheet" href="product.css">
+  <link rel="stylesheet" href="../../group.css">
 </head>
 <body>
 
@@ -71,7 +72,40 @@
     </div>
   </section>
 
+
+
+
+
+
+
+  <dialog class="bag-modal">
+  <div class="bag-head">
+    <button class="bag-close-btn" type="button" aria-label="Close bag">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <h2 class="bag-title">Your Bag</h2>
+  </div>
+
+  <div class="bag-list">
+
+    <div class="bag-item">
+    </div>
+
+  </div>
+
+  <div class="bag-footer">
+    <div class="bag-total-row">
+      <span class="bag-total-label">Total:</span>
+      <span class="bag-total-value">$0,00</span>
+    </div>
+    <button class="checkout-btn" type="button">Checkout</button>
+  </div>
+</dialog>
+
 </body>
 <script type="module" src="./JS/product.js"></script>
 <script type="module" src="./JS/product_FORM.js"></script>
+<script src="../../group.js" type="module"></script>
 </html>
